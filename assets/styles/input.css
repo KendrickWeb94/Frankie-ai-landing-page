@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Inter";
+  font-weight: 400;
+  font-style: normal;
+  src: url("../fonts/inter/Inter_24pt-Regular.ttf") format("truetype");
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@base {
+  html {
+    font-size: 14px;
+    font-family: var(--font-inter);
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: var(--font-inter);
+  }
+  .font-inter {
+    font-family: var(--font-inter);
+  }
+}
+
+@theme {
+  --font-inter: "Inter", sans-serif;
+  --color-primary: #ceef4c;
+  --color-bg-hero: #0d0e11;
+  --color-bg-body: #f6f7fa;
+  --color-badge: #27282b;
+  --color-bg-body2: #e9ebf1;
+  --color-paragraph: #747781;
+}
+
+.max-w-90 {
+  width: 100%;
+  max-width: 90%;
+  margin: 0 auto 0;
+}
+.max-w-90-sm {
+  width: 100%;
+  max-width: 80%;
+  margin: 0 auto 0;
+}
+.max-w-90-xs {
+  width: 100%;
+  max-width: 70%;
+  margin: 0 auto 0;
+}
+
+@layer components {
+  .active {
+    @apply text-primary relative after:w-[95%] after:bottom-0 after:absolute after:left-0 after:h-[1px] after:bg-primary after:rounded-full;
+  }
+  .faq-question {
+    @apply w-full text-left py-4 px-2 md:px-6 font-semibold  flex justify-between items-center  cursor-pointer;
+  }
+  .faq-answer {
+    @apply md:px-6 px-2 text-paragraph font-medium py-2 pb-4 hidden;
+  }
+  .faq-active {
+    @apply bg-primary/30;
+  }
+  .header-active {
+    @apply fixed top-0 z-50 left-0 bg-bg-hero;
+  }
+  .header-normal {
+    @apply relative left-0 z-10  bg-transparent;
+  }
+  .smooth {
+    @apply transition-all ease-in-out delay-300 duration-300;
+  }
+  .btn-primary {
+    @apply w-fit px-4 py-2 text-sm bg-primary transition-all delay-200 duration-200 ease-in-out opacity-90 hover:opacity-100 cursor-pointer font-inter rounded-xl font-semibold;
+  }
+}
+
+/* npx @tailwindcss/cli -i ./assets/styles/input.css -o ./assets/styles/output.css --watch */

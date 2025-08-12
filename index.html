@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Frankie AI – Advanced Artificial Intelligence Solutions</title>
+    <meta
+      name="description"
+      content="Frankie AI offers cutting-edge artificial intelligence solutions to automate, optimize, and innovate your business. Discover our AI-powered tools and services."
+    />
+    <meta
+      name="keywords"
+      content="Frankie AI, artificial intelligence, AI solutions, machine learning, automation, business optimization, AI tools"
+    />
+    <meta name="author" content="Frankie AI" />
+    <link rel="canonical" href="https://yourdomain.com/" />
+    <meta
+      property="og:title"
+      content="Frankie AI – Advanced Artificial Intelligence Solutions"
+    />
+    <meta
+      property="og:description"
+      content="Frankie AI offers cutting-edge artificial intelligence solutions to automate, optimize, and innovate your business."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yourdomain.com/" />
+    <meta property="og:image" content="https://yourdomain.com/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Frankie AI – Advanced Artificial Intelligence Solutions"
+    />
+    <meta
+      name="twitter:description"
+      content="Frankie AI offers cutting-edge artificial intelligence solutions to automate, optimize, and innovate your business."
+    />
+    <meta name="twitter:image" content="https://yourdomain.com/og-image.jpg" />
+    <link rel="icon" href="./assets/img/Icon.png" />
+    <link rel="stylesheet" href="./assets/styles/output.css" />
+    <link rel="stylesheet" href="./assets/fonts/icon/style.css" />
+    <link rel="stylesheet" href="./assets/styles/swiper-bundle.min.css" />
+    <script src="./assets/js/app.js"></script>
+    <script src="./assets/js/swiper-bundle.min.js"></script>
+  </head>
+  <body class="font-inter relative mx-auto">
+    <!-- Blurred Backdrop -->
+    <div
+      id="sidebar-backdrop"
+      class="fixed inset-0 bg-bg-hero/50 backdrop-blur-sm hidden z-40 transition-all duration-300 backdrop-transition"
+    ></div>
+
+    <!-- Mobile Sidebar Menu -->
+    <aside
+      id="sidebar"
+      class="fixed top-0 left-0 h-full w-64 bg-bg-hero text-bg-body shadow-lg z-50 transform md:hidden -translate-x-full transition-transform duration-300 ease-in-out lg:translate-x-0"
+    >
+      <div class="p-6 flex flex-col h-full">
+        <div
+          class="flex items-center justify-between pb-4 border-b border-bg-body2/10"
+        >
+          <a href="/" class="logo">
+            <img
+              src="./assets/img/logo.png"
+              alt="Frankie AI Logo"
+              aria-label="frankie ai logo you can also click this image to refresh the page or come back to the home page"
+              class="max-w-32"
+            />
+            <span class="sr-only">Frankie AI logo</span>
+          </a>
+          <!-- Close button (optional, but good practice) -->
+          <button
+            id="sidebar-close"
+            class="text-bg-body lg:hidden focus:outline-none"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-6 w-6"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M6 18L18 6M6 6l12 12"
+              />
+            </svg>
+          </button>
+        </div>
+        <!-- Navigation links -->
+        <ul
+          class="flex flex-col text-paragraph justify-center h-full font-inter gap-6"
+          id="main-nav"
+        >
+          <li class="active after:w-0"><a href="/">Home</a></li>
+          <li
+            class="relative after:w-[90%] hover:text-primary transition-all ease-in-out delay-500 duration-500 after:bottom-0 after:absolute after:left-0 after:h-[1px] after:bg-transparent hover:after:bg-primary after:rounded-full"
+          >
+            <a href="#features">Features</a>
+          </li>
+          <li
+            class="relative after:w-[90%] hover:text-primary transition-all ease-in-out delay-500 duration-500 after:bottom-0 after:absolute after:left-0 after:h-[1px] after:bg-transparent hover:after:bg-primary after:rounded-full"
+          >
+            <a href="#Testimonials">Social proof</a>
+          </li>
+          <li
+            class="relative after:w-[90%] hover:text-primary transition-all ease-in-out delay-500 duration-500 after:bottom-0 after:absolute after:left-0 after:h-[1px] after:bg-transparent hover:after:bg-primary after:rounded-full"
+          >
+            <a href="#pricing">Pricing</a>
+          </li>
+          <li
+            class="relative after:w-0 hover:text-primary transition-all ease-in-out delay-500 duration-500 hover:after:w-[95%] after:bottom-0 after:absolute after:left-0 after:h-[1px] after:bg-transparent hover:after:bg-primary after:rounded-full"
+          >
+            <a href="#faq">Frequently asked questions</a>
+          </li>
+        </ul>
+      </div>
+    </aside>
+
+    <main class="relative w-full">
+      <div
+        class="fixed top-0 left-0 w-full mx-auto flex items-center justify-center z-30"
+      >
+        <div
+          class="w-full rounded-full max-w-[90%] px-6 py-3 my-2 mx-auto text-paragraph bg-bg-hero"
+        >
+          <header
+            id="header-active-nav"
+            class="flex py-3 w-full items-center header-normal justify-between"
+          >
+            <div class="flex items-center gap-12">
+              <a href="/" class="logo">
+                <img
+                  src="./assets/img/logo.png"
+                  alt="Franke AI Logo"
+                  aria-label="frankie ai logo you can also click this image to refresh the page or come back to the home page"
+                  class="max-w-32 sm:max-w-44"
+                />
+                <span class="sr-only">Frankie AI logo</span>
+              </a>
+              <ul
+                class="md:flex hidden items-center text-paragraph font-inter gap-6"
+                id="main-nav"
+              >
+                <li class="active"><a href="/">Home</a></li>
+                <li class="relative hover:text-primary">
+                  <a href="#features">Features</a>
+                </li>
+                <li class="relative hover:text-primary">
+                  <a href="#Testimonials">Social Proof</a>
+                </li>
+                <li class="relative hover:text-primary">
+                  <a href="#pricing">Pricing</a>
+                </li>
+                <li class="relative hover:text-primary">
+                  <a href="#faq">Frequently asked questions</a>
+                </li>
+              </ul>
+            </div>
+            <div class="flex items-center gap-6">
+              <button class="btn-primary text-black text-sm font-inter">
+                Get Started
+                <span class="sr-only">click the button to get started</span>
+              </button>
+              <div
+                id="sidebar-toggle"
+                class="items-center md:hidden flex gap-[6px] cursor-pointer flex-col"
+              >
+                <div class="sr-only">
+                  you're on mobile , click the icon to bring out the sidebar
+                  menu so u can navigate links
+                </div>
+                <span class="w-6 h-[2px] bg-white rounded-4xl"></span>
+                <span class="w-6 h-[2px] bg-white rounded-4xl"></span>
+                <span class="w-6 h-[2px] bg-white rounded-4xl"></span>
+              </div>
+            </div>
+          </header>
+        </div>
+      </div>
+      <div
+        id="scroll-to-top"
+        class="fixed right-0 hidden cursor-pointer bottom-0 m-8 z-50"
+      >
+        <button
+          class="size-12 rounded-full cursor-pointer flex items-center justify-center border border-primary bg-bg-hero"
+        >
+          <i class="ph ph-arrow-up text-primary text-2xl"></i>
+        </button>
+      </div>
+      <section
+        class="hero-section relative bg-bg-hero min-h-dvh sm:min-h-[120dvh]"
+      >
+        <div class="max-w-90">
+          <header id="" class="hidden py-3 w-full items-center justify-between">
+            <nav class="flex items-center gap-12">
+              <a href="/" class="logo">
+                <img
+                  src="./assets/img/logo.png"
+                  alt="Franke AI Logo"
+                  aria-label="frankie ai logo you can also click this image to refresh the page or come back to the home page"
+                  class="max-w-32 sm:max-w-44"
+                />
+                <span class="sr-only">Frankie AI logo</span>
+              </a>
+              <ul
+                class="md:flex hidden items-center text-paragraph font-inter gap-6"
+                id="main-nav"
+              >
+                <li class="active"><a href="/">Home</a></li>
+                <li
+                  class="relative after:w-[90%] hover:text-primary transition-all ease-in-out delay-500 duration-500 hover:after:w-[95%] after:bottom-0 after:absolute after:left-0 after:h-[1px] after:bg-transparent hover:after:bg-primary after:rounded-full"
+                >
+                  <a href="#features">Features</a>
+                </li>
+                <li
+                  class="relative after:w-[90%] hover:text-primary transition-all ease-in-out delay-500 duration-500 hover:after:w-[95%] after:bottom-0 after:absolute after:left-0 after:h-[1px] after:bg-transparent hover:after:bg-primary after:rounded-full"
+                >
+                  <a href="#Testimonials">Social Proof</a>
+                </li>
+                <li
+                  class="relative after:w-[90%] hover:text-primary transition-all ease-in-out delay-500 duration-500 hover:after:w-[95%] after:bottom-0 after:absolute after:left-0 after:h-[1px] after:bg-transparent hover:after:bg-primary after:rounded-full"
+                >
+                  <a href="#pricing">Pricing</a>
+                </li>
+                <li
+                  class="relative after:w-0 hover:text-primary transition-all ease-in-out delay-500 duration-500 hover:after:w-[95%] after:bottom-0 after:absolute after:left-0 after:h-[1px] after:bg-transparent hover:after:bg-primary after:rounded-full"
+                >
+                  <a href="#faq">Frequently asked questions</a>
+                </li>
+              </ul>
+            </nav>
+            <div class="flex items-center gap-6">
+              <button class="btn-primary text-sm font-inter">
+                Get Started
+                <span class="sr-only">click the button to get started</span>
+              </button>
+              <div
+                id="sidebar-toggle"
+                class="items-center md:hidden flex gap-[6px] cursor-pointer flex-col"
+              >
+                <div class="sr-only">
+                  you're on mobile , click the icon to bring out the sidebar
+                  menu so u can navigate links
+                </div>
+                <span class="w-6 h-[2px] bg-white rounded-4xl"></span>
+                <span class="w-6 h-[2px] bg-white rounded-4xl"></span>
+                <span class="w-6 h-[2px] bg-white rounded-4xl"></span>
+              </div>
+            </div>
+          </header>
+
+          <div class="flex items-center justify-center pt-32">
+            <div class="flex items-center flex-col space-y-6 justify-center">
+              <p
+                class="px-4 w-fit py-1 relative z-10 bg-white/10 rounded-md text-xs text-white/80"
+              >
+                Unique Technology
+              </p>
+              <h1
+                class="text-white relative z-10 text-center font-semibold sm:text-6xl text-5xl"
+              >
+                Unleash the Power of AI
+              </h1>
+              <p class="text-paragraph relative z-10 text-center">
+                Frankie is an AI-powered chatbot app that allows users to have
+                <br class="hidden md:block" />
+                conversations with a virtual assistant.
+              </p>
+              <div
+                class="flex w-full relative z-10 flex-wrap items-center gap-4 justify-center"
+              >
+                <input
+                  type="email"
+                  name="email"
+                  id="email"
+                  placeholder="E-mail address..."
+                  class="placeholder:text-white/50 text-sm px-2 py-2 rounded-lg bg-white/10 max-w-[300px] w-full focus:outline-0 smooth focus:placeholder:opacity-0 text-white/50 focus:shadow-2xl focus:shadow-white/50"
+                />
+                <span class="sr-only">enter your email to get notified</span>
+                <div class="btn-primary text-sm">Get notified</div>
+              </div>
+              <img
+                src="./assets/img/hero.png"
+                aria-label="a desktop and mobile phone visual of frankie AI interface  which is user friendly for everybody"
+                alt="a desktop and mobile phone visual of frankie's AI interface , which is user friendly for everybody"
+                class="max-w-[1200px] px-2 absolute bottom-0 w-full"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="feature-section bg-bg-body min-h-dvh">
+        <div class="max-w-90 w-full space-y-16">
+          <div
+            id="features"
+            class="space-y-6 flex flex-col w-full items-center justify-center pt-24"
+          >
+            <p
+              class="px-4 text-xs py-1 rounded-md font-medium bg-badge/10 w-fit"
+            >
+              Features
+            </p>
+            <h2 class="text-5xl leading-[1.3] font-semibold text-center">
+              Revolutionize Your Workflow
+            </h2>
+            <div
+              class="flex flex-col gap-6 md:grid md:grid-cols-2 lg:grid-cols-4 w-full justify-center"
+            >
+              <!-- Card 1: 24/7 Data Collection -->
+              <div
+                class="rounded-4xl flex flex-col bg-white overflow-hidden lg:col-span-2"
+              >
+                <div class="flex items-center justify-center">
+                  <!-- img2.png with responsive classes for width and margin -->
+                  <img
+                    src="./assets/img/img2.png"
+                    class="w-full max-w-xs sm:max-w-sm md:max-w-md lg:max-w-96"
+                    alt="phone with AI assistant interface"
+                    aria-label="phone with franke-ai interface"
+                  />
+                  <span class="sr-only"
+                    >A dark-themed mobile AI assistant interface showing the
+                    same "Latest activity" prompts and a text input field at the
+                    bottom with a query about "DNS for my server."</span
+                  >
+                </div>
+                <div class="p-6 md:p-8 space-y-4">
+                  <h1 class="text-gray-900 font-semibold text-2xl">
+                    24/7 Data Collection
+                  </h1>
+                  <p class="text-paragraph">
+                    By analyzing user interactions, chat AI can help businesses
+                    identify trends and patterns, making it easier to tailor
+                    products.
+                  </p>
+                  <button class="btn-primary text-sm">Get Started</button>
+                  <span class="sr-only">click the button to get started</span>
+                </div>
+              </div>
+
+              <!-- Card 2: Personalization -->
+              <div
+                class="rounded-4xl flex flex-col relative bg-white overflow-hidden lg:col-span-2"
+              >
+                <!-- This card is reversed on mobile and desktop for visual variety -->
+                <div class="p-6 md:p-8 space-y-4">
+                  <h1 class="text-gray-900 font-semibold text-2xl">
+                    Personalization
+                  </h1>
+                  <p class="text-paragraph">
+                    This could include addressing the user by name, offering
+                    customized product recommendations, or remembering previous
+                    preferences.
+                  </p>
+                  <button class="btn-primary text-sm">Get Started</button>
+                  <span class="sr-only">click the button to get started</span>
+                </div>
+                <div class="mr-auto pl-12">
+                  <!-- img1.png with responsive classes for width and margin -->
+                  <img
+                    src="./assets/img/img1.png"
+                    class="w-full"
+                    alt="desktop AI assistant interface"
+                    aria-label="phone with franke-ai interface"
+                  />
+                  <span class="sr-only"
+                    >A dark-themed desktop AI assistant interface with a
+                    sidebar, a greeting to "Chris," and two suggested prompts
+                    for "quantum computing" and "HTTP requests in
+                    Javascript."</span
+                  >
+                </div>
+              </div>
+
+              <!-- Card 3: More Accurate Responses -->
+              <div
+                class="rounded-4xl p-8 py-12 flex items-center justify-center bg-white flex-col gap-6 space-y-8 md:col-span-2 lg:col-span-4"
+              >
+                <!-- Placeholder image for the third card -->
+                <img
+                  src="./assets/img/Image.png"
+                  alt="a demostration visual of questions being asked"
+                  aria-label="user asked frankie AI how do i make an http request in javascript and explain quantum computing"
+                />
+                <div class="space-y-6 text-center">
+                  <h1 class="text-3xl font-semibold">
+                    More Accurate Responses
+                  </h1>
+                  <p class="text-paragraph">
+                    This advantage emphasizes how chat AI can provide faster
+                    and<br class="hidden sm:inline" />
+                    more accurate responses to user inquiries.
+                  </p>
+                  <button class="btn-primary text-sm">Get Started</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="Testimonials" class="mx-auto md:max-w-[76%] max-w-[90%] py-24">
+          <div
+            class="flex w-full flex-wrap md:flex-nowrap items-center justify-between gap-8"
+          >
+            <div class="space-y-6 md:max-w-[50%] w-full">
+              <p
+                class="px-4 text-xs py-1 rounded-md font-medium bg-badge/10 w-fit"
+              >
+                Testimonials
+              </p>
+              <h1 class="text-4xl font-semibold">What Customers Say</h1>
+              <p class="text-paragraph font-medium leading-[1.8]">
+                Read what our satisfied customers have to say about our
+                products/services. <br class="md:block hidden" />We take pride
+                in providing exceptional customer service
+                <br class="md:block hidden" />
+                and value their feedback.
+              </p>
+            </div>
+            <div class="swiper mySwiper h-[350px] overflow-hidden w-full">
+              <div
+                class="w-full h-[80px] bg-gradient-to-b from-bg-body z-30 via-bg-body/10 to-bg-body/5 top-0 left-0 absolute"
+              ></div>
+
+              <div
+                class="w-full h-[100px] bg-gradient-to-t from-bg-body z-30 via-bg-body/10 to-bg-body/5 bottom-0 left-0 absolute"
+              ></div>
+
+              <div class="swiper-wrapper pb-12 h-[300px]">
+                <div class="swiper-slide h-[300px] w-fit">
+                  <div class="bg-white rounded-4xl w-full p-6 space-y-6">
+                    <p class="text-gray-700 leading-[1.6] font-medium">
+                      I recently used an AI chat system and it exceeded my
+                      expectations. The speed and accuracy of the responses were
+                      impressive, and the personalized recommendations were a
+                      nice touch. I highly recommend it to anyone looking to
+                      streamline their communication process
+                    </p>
+                    <div class="flex items-center gap-4">
+                      <img
+                        src="./assets/img/person.png"
+                        class="size-8 object-cover rounded-full"
+                        alt="a visual pic of Derek Johnson"
+                        aria-label="a picture of Derek Johnson"
+                      />
+                      <div class="">
+                        <h1 class="font-semibold">Derek Johnson</h1>
+                        <p class="text-paragraph text-sm">
+                          VP of Engineering at Facebook
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide h-[300px] w-fit">
+                  <div class="bg-white rounded-4xl w-full p-6 space-y-6">
+                    <p class="text-paragraph leading-[1.6] font-medium">
+                      I recently used an AI chat system and it exceeded my
+                      expectations. The speed and accuracy of the responses were
+                      impressive, and the personalized recommendations were a
+                      nice touch. I highly recommend it to anyone looking to
+                      streamline their communication process
+                    </p>
+                    <div class="flex items-center gap-4">
+                      <img
+                        src="./assets/img/person.png"
+                        class="size-8 object-cover rounded-full"
+                        alt="a visual pic of Derek Johnson"
+                        aria-label="a picture of Derek Johnson"
+                      />
+                      <div class="">
+                        <h1 class="font-semibold">Derek Johnson</h1>
+                        <p class="text-paragraph text-sm">
+                          VP of Engineering at Facebook
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide h-[300px] w-fit">
+                  <div class="bg-white rounded-4xl w-full p-6 space-y-6">
+                    <p class="text-paragraph leading-[1.6] font-medium">
+                      I recently used an AI chat system and it exceeded my
+                      expectations. The speed and accuracy of the responses were
+                      impressive, and the personalized recommendations were a
+                      nice touch. I highly recommend it to anyone looking to
+                      streamline their communication process
+                    </p>
+                    <div class="flex items-center gap-4">
+                      <img
+                        src="./assets/img/person.png"
+                        class="size-8 object-cover rounded-full"
+                        alt="a visual pic of Derek Johnson"
+                        aria-label="a picture of Derek Johnson"
+                      />
+                      <div class="">
+                        <h1 class="font-semibold">Derek Johnson</h1>
+                        <p class="text-paragraph text-sm">
+                          VP of Engineering at Facebook
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+          </div>
+        </div>
+        <div id="pricing" class="max-w-90 md:max-w-90-sm py-24">
+          <div
+            class="w-full flex items-center space-y-6 flex-col justify-center"
+          >
+            <p
+              class="px-4 text-xs py-1 rounded-md font-medium bg-badge/10 w-fit"
+            >
+              Pricing
+            </p>
+            <h1
+              aria-label="Choose your best plan"
+              class="text-4xl text-center font-semibold"
+            >
+              Choose Your Best Plan
+            </h1>
+            <div
+              class="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 items-center pt-12 justify-center gap-8"
+            >
+              <div
+                class="rounded-4xl bg-white p-8 space-y-6 hover:scale-105 transition-all delay-200 duration-200 ease-in-out"
+              >
+                <p
+                  class="px-4 text-sm py-1 rounded-md font-medium bg-badge/10 w-fit"
+                >
+                  Basic Plan
+                </p>
+                <div class="">
+                  <h1 class="font-extrabold text-4xl pricing-price">$29.99</h1>
+                  <p class="text-paragraph font-medium">per user , per month</p>
+                </div>
+                <div class="space-y-2">
+                  <p class="font-semibold text-paragraph">AI-powered Chatbot</p>
+                  <div class="w-full bg-gray-300/30 h-[1px]"></div>
+                  <p class="font-semibold text-paragraph">
+                    Up to 500 interactions per month
+                  </p>
+                  <div class="w-full bg-gray-300/30 h-[1px]"></div>
+                  <p class="font-semibold text-paragraph">Email support</p>
+                  <div class="w-full bg-gray-300/30 h-[1px]"></div>
+                </div>
+                <button class="btn-primary text-sm">Choose plan</button>
+              </div>
+              <div class="rounded-4xl scale-110 bg-bg-hero p-8 space-y-6">
+                <p
+                  class="px-4 text-sm py-1 rounded-md text-primary flex items-center gap-2 font-medium bg-primary/10 w-fit"
+                >
+                  <img
+                    src="./assets/img/Icon.png"
+                    class="size-4"
+                    alt="premium icon symbol"
+                    aria-label="premium icon symbol"
+                  />
+                  Premium
+                </p>
+                <div class="">
+                  <h1 class="font-extrabold text-white text-4xl pricing-price">
+                    $239.99
+                  </h1>
+                  <p class="text-paragraph font-medium">per user , per month</p>
+                </div>
+                <div class="space-y-2">
+                  <p class="font-medium text-white/90">AI-powered Chatbot</p>
+                  <div class="w-full bg-gray-300/30 h-[1px]"></div>
+                  <p class="font-medium text-white/90">
+                    Up to 10,000 interactions per month
+                  </p>
+                  <div class="w-full bg-gray-300/30 h-[1px]"></div>
+                  <p class="font-medium text-white/90">
+                    Chat and Email support
+                  </p>
+                  <div class="w-full bg-gray-300/30 h-[1px]"></div>
+                  <p class="font-medium text-white/90">24/7 File archive</p>
+                </div>
+                <button class="btn-primary text-sm">Choose plan</button>
+              </div>
+              <div
+                class="rounded-4xl bg-white p-8 space-y-6 hover:scale-105 transition-all delay-200 duration-200 ease-in-out"
+              >
+                <p
+                  class="px-4 text-sm py-1 rounded-md font-medium bg-badge/10 w-fit"
+                >
+                  Standard Plan
+                </p>
+                <div class="">
+                  <h1 class="font-extrabold text-4xl pricing-price">$89.99</h1>
+                  <p class="text-paragraph font-medium">per user , per month</p>
+                </div>
+                <div class="space-y-2">
+                  <p class="font-semibold text-paragraph">AI-powered Chatbot</p>
+                  <div class="w-full bg-gray-300/30 h-[1px]"></div>
+                  <p class="font-semibold text-paragraph">
+                    Up to 2,500 interactions per month
+                  </p>
+                  <div class="w-full bg-gray-300/30 h-[1px]"></div>
+                  <p class="font-semibold text-paragraph">
+                    Chat and Email support
+                  </p>
+                  <div class="w-full bg-gray-300/30 h-[1px]"></div>
+                </div>
+                <button class="btn-primary text-sm">Choose plan</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="faq" class="max-w-90 md:max-w-90-sm py-24">
+          <div
+            class="w-full flex items-center space-y-6 flex-col justify-center"
+          >
+            <p
+              class="px-4 text-xs py-1 rounded-md font-medium bg-badge/10 w-fit"
+            >
+              FAQ
+            </p>
+            <h1 class="text-4xl text-center font-semibold">
+              Frequently Asked Questions
+            </h1>
+          </div>
+          <div class="mt-8 w-full md:max-w-2xl mx-auto">
+            <div id="faq-accordion">
+              <!-- Question 1 (open by default) -->
+              <div class="border-b border-paragraph/20">
+                <button class="faq-question faq-active" aria-expanded="true">
+                  What is Frankie AI and how does it work?
+                  <i class="ph ph-plus faq-arrow"></i>
+                </button>
+                <div class="faq-answer block">
+                  Frankie AI is an advanced chatbot powered by artificial
+                  intelligence, designed to assist users with queries, automate
+                  tasks, and provide personalized recommendations through
+                  natural conversations.
+                </div>
+              </div>
+              <!-- Question 2 -->
+              <div class="border-b border-paragraph/20">
+                <button class="faq-question" aria-expanded="false">
+                  Is my data secure with Frankie AI?
+                  <i class="ph ph-plus faq-arrow"></i>
+                </button>
+                <div class="faq-answer">
+                  Yes, Frankie AI uses industry-standard encryption and privacy
+                  protocols to ensure your data is safe and confidential.
+                </div>
+              </div>
+              <!-- Question 3 -->
+              <div class="border-b border-paragraph/20">
+                <button class="faq-question" aria-expanded="false">
+                  Can I integrate Frankie AI with other tools?
+                  <i class="ph ph-plus faq-arrow"></i>
+                </button>
+                <div class="faq-answer">
+                  Absolutely! Frankie AI offers integrations with popular
+                  business tools and platforms to streamline your workflow.
+                </div>
+              </div>
+              <!-- Question 4 -->
+              <div class="border-b border-paragraph/20">
+                <button class="faq-question" aria-expanded="false">
+                  What support options are available?
+                  <i class="ph ph-plus faq-arrow"></i>
+                </button>
+                <div class="faq-answer">
+                  We provide 24/7 chat and email support for all users, with
+                  priority support for premium subscribers.
+                </div>
+              </div>
+              <!-- Question 5 -->
+              <div class="border-b border-paragraph/10">
+                <button class="faq-question" aria-expanded="false">
+                  How do I get started with Frankie AI?
+                  <i class="ph ph-plus faq-arrow"></i>
+                </button>
+                <div class="faq-answer">
+                  Simply sign up on our website, choose a plan, and start
+                  chatting with Frankie AI right away!
+                </div>
+              </div>
+              <!-- Question 6 -->
+              <div class="border-b border-paragraph/20">
+                <button class="faq-question" aria-expanded="false">
+                  Can Frankie AI be customized for my business?
+                  <i class="ph ph-plus faq-arrow"></i>
+                </button>
+                <div class="faq-answer">
+                  Yes, we offer customization options to tailor Frankie AI’s
+                  responses and features to your specific business needs.
+                </div>
+              </div>
+              <!-- Question 7 -->
+              <div class="border-b border-paragraph/20">
+                <button class="faq-question" aria-expanded="false">
+                  What languages does Frankie AI support?
+                  <i class="ph ph-plus faq-arrow"></i>
+                </button>
+                <div class="faq-answer">
+                  Frankie AI supports multiple languages, including English,
+                  Spanish, French, and more.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <footer class="min-h-dvh bg-bg-hero w-full relative">
+          <div class="max-w-90-sm w-full relative min-h-full">
+            <img
+              src="./assets/img/footer.png"
+              alt="footer"
+              class="absolute top-0 left-0"
+            />
+            <div
+              class="pt-32 pb-16 mx-auto w-full gap-24 flex-wrap md:flex-nowrap flex items-center justify-between"
+            >
+              <div class="">
+                <h1
+                  class="text-white/90 font-medium text-4xl text-balance md:text-6xl leading-[1.2]"
+                >
+                  The future is now, <br class="md:block hidden" />
+                  Get started.
+                </h1>
+                <p class="text-paragraph mt-4">
+                  Frankie is an AI-powered chatbot app that allows users to have
+                  <br class="md:block hidden" />
+                  conversations with a virtual assistant.
+                </p>
+              </div>
+              <button class="btn-primary text-sm">Download the app</button>
+            </div>
+            <div
+              class="grid md:grid-cols-5 lg:grid-cols-6 justify-between gap-8 grid-cols-2"
+            >
+              <a href="/" class="logo lg:col-span-3">
+                <img
+                  src="./assets/img/logo.png"
+                  alt="Franke AI Logo"
+                  class="max-w-32 sm:max-w-44"
+                />
+                <span class="sr-only">Frankie AI logo</span>
+              </a>
+              <div class="space-y-4">
+                <h1 class="font-semibold text-white/90">Company</h1>
+                <ul class="text-paragraph flex gap-2 justify-start flex-col">
+                  <li
+                    class="smooth cursor-pointer hover:translate-x-2 hover:text-primary"
+                  >
+                    About
+                  </li>
+                  <li
+                    class="smooth cursor-pointer hover:translate-x-2 hover:text-primary"
+                  >
+                    Careers
+                  </li>
+                </ul>
+              </div>
+              <div class="space-y-4">
+                <h1 class="font-semibold text-white/90">Help</h1>
+                <ul class="text-paragraph flex gap-2 justify-start flex-col">
+                  <li
+                    class="smooth cursor-pointer hover:translate-x-2 hover:text-primary"
+                  >
+                    FAQs
+                  </li>
+                  <li
+                    class="smooth cursor-pointer hover:translate-x-2 hover:text-primary"
+                  >
+                    Contact Support
+                  </li>
+                </ul>
+              </div>
+              <div class="space-y-4">
+                <h1 class="font-semibold text-white/90">Access</h1>
+                <ul class="text-paragraph flex gap-2 justify-start flex-col">
+                  <li
+                    class="smooth cursor-pointer hover:translate-x-2 hover:text-primary"
+                  >
+                    Login
+                  </li>
+                  <li
+                    class="smooth cursor-pointer hover:translate-x-2 hover:text-primary"
+                  >
+                    Request Demo
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="w-full h-[0.5px] bg-paragraph/30 my-12"></div>
+            <p class="text-paragraph">Copyright © 2023. All rights reserved</p>
+          </div>
+        </footer>
+      </section>
+    </main>
+
+    <script>
+      var swiper = new Swiper(".mySwiper", {
+        slidesPerView: 1.1,
+        direction: "vertical",
+
+        loop: true,
+        spaceBetween: 10,
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        breakpoints: {
+          640: {
+            slidesPerView: 1.5,
+            spaceBetween: 10,
+          },
+          768: {
+            slidesPerView: 1.2,
+            spaceBetween: 10,
+          },
+          1024: {
+            slidesPerView: 1.4,
+            spaceBetween: 10,
+          },
+        },
+      });
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Frankie AI",
+        "url": "https://franke-ai.com/",
+        "logo": "https://franke-ai/logo.png",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "email": "info@yourdomain.com",
+          "contactType": "Customer Service"
+        }
+      }
+    </script>
+  </body>
+</html>
